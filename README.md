@@ -44,3 +44,7 @@ Q4 — Abstraction
 PowerShell
 php q4-abstraction\index.php
 Prints formatted export rows, writes q4-abstraction\output\scores_report.md, and confirms Cannot instantiate abstract class ReportExporter.
+
+## AI Usage Disclosure
+
+AI assistance was **not** used to author the OOP class designs or core PHP assignment logic. It was used only as a technical assistant during final verification for CLI troubleshooting (identifying UTF-8 BOM/leading-blank-line issues with `declare(strict_types=1);` and `require_once` path fixes) and for structuring this `README.md` documentation. All code behavior and outputs were manually reviewed and verified before submission.
