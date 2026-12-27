@@ -2,7 +2,7 @@
 <?php
 declare(strict_types=1);
 
-// Name: Kofi (replace with full name) | Student ID: 22493429 | Question 1
+// Name: Kelvin Marfo Mintah | Student ID: 22493429 | Question 1
 
 class StudentRecord
 {
