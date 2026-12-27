@@ -1,4 +1,3 @@
-
 <?php
 declare(strict_types=1);
 
@@ -7,6 +6,8 @@ declare(strict_types=1);
 require_once __DIR__ . '/CashPayment.php';
 require_once __DIR__ . '/MobileMoney.php';
 require_once __DIR__ . '/checkout.php';
+require_once __DIR__ . '/CardPayment.php';
+require_once __DIR__ . '/BankTransfer.php';
 
 $methods = [
     new CashPayment(),
